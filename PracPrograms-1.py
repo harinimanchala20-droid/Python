@@ -94,5 +94,26 @@ b= 40              #We take another variable 'b' and assign it a value
 print(a+b)    #Use '+' operator to find the sum of those two numbers
 70
 
+#P10
+a= 45
+b= 76
+temp=a
+a=b
+b=temp
+print(a)
+76
+print(b)
+45
+
+#P11
+pen= 10
+quantity= 5
+total_cost= pen*quantity
+print("The total cost of 5 pens=", total_cost)
+The total cost of 5 pens= 50
+
+
+#P12
+
 
 
